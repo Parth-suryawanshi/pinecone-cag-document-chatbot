@@ -1,0 +1,7 @@
+streamlit
+python-dotenv
+pinecone
+sentence-transformers
+groq
+pypdf
+python-docx
